@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-11",
   "source": "developer.work.weixin.qq.com",
   "operations": [
     {
@@ -6973,7 +6973,7 @@
           {
             "name": "miniprogram_pic_media_id",
             "required": true,
-            "description": "小程序消息封面的mediaid，封面图建议尺寸为520*416",
+            "description": "小程序消息封面的mediaid，封面图建议尺寸为520*416，图片大小请勿超过1MB",
             "type": null
           },
           {

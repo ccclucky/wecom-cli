@@ -685,7 +685,7 @@
     "type": 0,
     "status": 2,
     "title": "素材管理",
-    "order_id": 12288,
+    "order_id": 14336,
     "gray_status": 0
   },
   {
@@ -763,7 +763,7 @@
     "type": 0,
     "status": 2,
     "title": "打卡",
-    "order_id": 34816,
+    "order_id": 36864,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -817,7 +817,7 @@
     "type": 0,
     "status": 2,
     "title": "审批",
-    "order_id": 35840,
+    "order_id": 37888,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -848,7 +848,7 @@
     "type": 0,
     "status": 2,
     "title": "企业支付",
-    "order_id": 19456,
+    "order_id": 21504,
     "gray_status": 0
   },
   {
@@ -978,7 +978,7 @@
     "type": 0,
     "status": 2,
     "title": "电子发票",
-    "order_id": 13312,
+    "order_id": 15360,
     "gray_status": 0
   },
   {
@@ -1831,7 +1831,7 @@
     "type": 0,
     "status": 2,
     "title": "会话内容存档",
-    "order_id": 21504,
+    "order_id": 23552,
     "gray_status": 0
   },
   {
@@ -2215,7 +2215,7 @@
     "type": 0,
     "status": 2,
     "title": "紧急通知应用",
-    "order_id": 41984,
+    "order_id": 44032,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -2349,7 +2349,7 @@
     "type": 0,
     "status": 2,
     "title": "家校沟通",
-    "order_id": 22528,
+    "order_id": 24576,
     "gray_status": 0,
     "gray_info": {
       "level_id": [
@@ -2843,7 +2843,7 @@
     "type": 0,
     "status": 2,
     "title": "客户联系",
-    "order_id": 16384,
+    "order_id": 18432,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -4697,7 +4697,7 @@
     "type": 0,
     "status": 2,
     "title": "汇报",
-    "order_id": 36864,
+    "order_id": 38912,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -4823,7 +4823,7 @@
     "type": 0,
     "status": 2,
     "title": "政民沟通",
-    "order_id": 24576,
+    "order_id": 26624,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -5291,7 +5291,7 @@
     "type": 0,
     "status": 2,
     "title": "会议室",
-    "order_id": 38912,
+    "order_id": 40960,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -5363,7 +5363,7 @@
     "type": 0,
     "status": 2,
     "title": "日程",
-    "order_id": 28672,
+    "order_id": 30720,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -5399,7 +5399,7 @@
     "type": 0,
     "status": 2,
     "title": "会议",
-    "order_id": 30720,
+    "order_id": 32768,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -5437,7 +5437,7 @@
     "type": 0,
     "status": 2,
     "title": "直播",
-    "order_id": 32768,
+    "order_id": 34816,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -5653,7 +5653,7 @@
     "type": 0,
     "status": 2,
     "title": "微盘",
-    "order_id": 31744,
+    "order_id": 33792,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -5671,7 +5671,7 @@
     "type": 0,
     "status": 2,
     "title": "公费电话",
-    "order_id": 33792,
+    "order_id": 35840,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -5869,7 +5869,7 @@
     "type": 0,
     "status": 2,
     "title": "家校应用",
-    "order_id": 23552,
+    "order_id": 25600,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -7202,7 +7202,7 @@
     "type": 0,
     "status": 2,
     "title": "微信客服",
-    "order_id": 18432,
+    "order_id": 20480,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -8396,7 +8396,7 @@
     "type": 0,
     "status": 2,
     "title": "邮件",
-    "order_id": 26624,
+    "order_id": 28672,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -9740,7 +9740,7 @@
     "type": 0,
     "status": 2,
     "title": "文档",
-    "order_id": 27648,
+    "order_id": 29696,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -10045,7 +10045,7 @@
     "type": 0,
     "status": 2,
     "title": "连接微信",
-    "order_id": 15360,
+    "order_id": 17408,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -10063,7 +10063,7 @@
     "type": 0,
     "status": 2,
     "title": "办公",
-    "order_id": 25600,
+    "order_id": 27648,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -10516,7 +10516,7 @@
     "type": 0,
     "status": 2,
     "title": "小程序接入对外收款",
-    "order_id": 20480,
+    "order_id": 22528,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -15828,7 +15828,7 @@
     "type": 0,
     "status": 2,
     "title": "人事助手",
-    "order_id": 37888,
+    "order_id": 39936,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -16582,7 +16582,7 @@
     "type": 0,
     "status": 2,
     "title": "高级功能",
-    "order_id": 39936,
+    "order_id": 41984,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -16616,7 +16616,7 @@
     "type": 0,
     "status": 2,
     "title": "数据与智能专区",
-    "order_id": 14336,
+    "order_id": 16384,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
@@ -20658,7 +20658,7 @@
     "type": 0,
     "status": 2,
     "title": "待办",
-    "order_id": 29696,
+    "order_id": 31744,
     "gray_status": 0,
     "gray_info": {
       "level_id": [],
